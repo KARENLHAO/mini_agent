@@ -1,0 +1,283 @@
+.messageSection {
+  flex: 1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.messageList {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 20px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+@media (max-width: 900px) {
+  .messageList {
+    padding: 0 14px 24px;
+  }
+
+  .messageBubble {
+    max-width: min(620px, 96vw);
+  }
+}
+
+.emptyState {
+  margin: auto;
+  text-align: center;
+  max-width: 420px;
+}
+
+.emptyState p {
+  color: var(--muted);
+}
+
+.messageRow {
+  display: flex;
+  animation: riseIn 0.25s ease;
+}
+
+.user {
+  justify-content: flex-end;
+}
+
+.assistant {
+  justify-content: flex-start;
+}
+
+.messageBubble {
+  max-width: min(680px, 92vw);
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.user .messageBubble {
+  background: rgba(31, 111, 100, 0.16);
+  border-color: rgba(31, 111, 100, 0.4);
+}
+
+.messageMeta {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.messageAttachments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.attachmentChip {
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(31, 111, 100, 0.12);
+}
+
+.toolCard {
+  border-radius: 14px;
+  border: 1px dashed var(--border);
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: inset 0 0 0 1px rgba(31, 27, 22, 0.04);
+}
+
+.toolError {
+  border-color: rgba(204, 75, 59, 0.5);
+  background: rgba(204, 75, 59, 0.08);
+}
+
+.toolHeader {
+  width: 100%;
+  background: none;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.toolMeta {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.chevron {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.toolBody {
+  padding: 0 16px 16px;
+}
+
+.toolBody pre {
+  background: var(--code-bg);
+  border: 1px solid var(--code-border);
+  border-radius: 12px;
+  padding: 12px;
+  overflow-x: auto;
+}
+
+.scrollButton {
+  position: absolute;
+  right: 28px;
+  bottom: 18px;
+  border-radius: 999px;
+  border: none;
+  padding: 8px 14px;
+  background: var(--primary);
+  color: #fff;
+  cursor: pointer;
+}
+
+.markdownWrap :global(pre) {
+  margin: 0.4rem 0;
+}
+
+.markdownWrap {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.markdownWrap :global(pre),
+.markdownWrap :global(code) {
+  white-space: pre-wrap;
+  word-break: break-all;
+  overflow-wrap: anywhere;
+}
+
+.markdownWrap :global(p),
+.markdownWrap :global(span),
+.markdownWrap :global(li) {
+  word-break: break-all;
+  overflow-wrap: anywhere;
+}
+
+.codeBlock {
+  position: relative;
+}
+
+.copyButton {
+  position: absolute;
+  right: 12px;
+  top: 10px;
+  border: none;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.toolTrace {
+  border-radius: 14px;
+  border: 1px dashed var(--border);
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.75);
+  display: grid;
+  gap: 8px;
+}
+
+.toolTraceDone {
+  border-style: solid;
+}
+
+.toolTraceError {
+  border-color: rgba(204, 75, 59, 0.45);
+  background: rgba(204, 75, 59, 0.08);
+}
+
+.toolTraceHeader {
+  font-weight: 600;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+}
+
+.toolDots {
+  display: inline-block;
+  animation: toolPulse 1.2s infinite;
+  letter-spacing: 2px;
+}
+
+.toolTraceErrorText {
+  font-size: 0.85rem;
+  color: var(--danger);
+}
+
+.toolTraceBody {
+  display: grid;
+  gap: 10px;
+}
+
+.toolTraceLabel {
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.toolTraceBody pre {
+  background: var(--code-bg);
+  border: 1px solid var(--code-border);
+  border-radius: 12px;
+  padding: 12px;
+  overflow-x: auto;
+  margin: 0;
+}
+
+.toolAttachments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.toolDownload {
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  background: rgba(31, 111, 100, 0.12);
+}
+
+@keyframes toolPulse {
+  0% {
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.2;
+  }
+}
+
+@keyframes riseIn {
+  from {
+    transform: translateY(6px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

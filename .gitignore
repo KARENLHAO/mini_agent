@@ -1,0 +1,39 @@
+.codex
+.pnpm-store
+.vscode
+agent后端框架.md
+agent前端框架.md
+run.sh
+.env
+__pycache__
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Data/artifacts
+data/
+tmp/
+uploads/
+mini-agent-backend/data/
+mini-agent-backend/.env
+mini-agent-backend/env/.env
+mini-agent-web/.env
+
+# Logs
+*.log
+
+# OS
+.DS_Store

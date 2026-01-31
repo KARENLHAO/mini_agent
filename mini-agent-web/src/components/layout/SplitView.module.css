@@ -1,0 +1,21 @@
+.appShell {
+  display: grid;
+  grid-template-columns: clamp(240px, 22vw, 320px) 1fr;
+  height: 100vh;
+  width: 100%;
+  background: var(--bg);
+}
+
+.chatPane {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  min-width: 0;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.4), transparent 30%);
+}
+
+@media (max-width: 960px) {
+  .appShell {
+    grid-template-columns: 1fr;
+  }
+}

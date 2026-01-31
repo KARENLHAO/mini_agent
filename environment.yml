@@ -1,0 +1,24 @@
+name: mini-agent
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - fastapi
+      - uvicorn[standard]
+      - pydantic-settings
+      - sqlalchemy
+      - aiosqlite
+      - httpx
+      - python-multipart
+      - orjson
+      - chromadb
+      - flagembedding
+      - langfuse
+      - mcp
+      - biopython
+      - pypdf
+      - python-docx
+      - openpyxl
